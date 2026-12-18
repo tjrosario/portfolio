@@ -45,7 +45,7 @@ export const siteConfig = {
   siteUrl:  "https://tommyrosario.me",
   ogImage:  "/og",
   /** Update on significant content changes; feeds the sitemap and JSON-LD */
-  lastUpdated: "2026-11-04",
+  lastUpdated: "2026-12-17",
   /** Primary meta description — ≤160 chars */
   metaDescription:
     "Tommy Rosario is a senior frontend engineer specializing in React, Next.js, and AI-assisted delivery. Open to full-time, contract, and consulting work.",
@@ -162,6 +162,21 @@ export const siteConfig = {
 
   // ── Projects ──────────────────────────────────────────────────────────────
   projects: [
+    {
+      name: "Last Seat",
+      slug: "last-seat",
+      icon: "ticket",
+      description:
+        "Ticketing for school plays that never sells a seat twice. The live demo sends 200 simulated buyers after 40 seats in a real Postgres database, then runs the same crowd against the usual \"check, then book\" code so you can watch the double sales happen.",
+      stack: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Vitest", "Playwright", "Vercel"],
+      highlights: [
+        "Row locks with SKIP LOCKED: no seat sold twice under load",
+        "Seat holds that expire on their own, with per-buyer limits",
+        "Tests that break the code on purpose to prove they catch it",
+      ],
+      github: "https://github.com/tjrosario/last-seat",
+      live:   "https://last-seat-chi.vercel.app",
+    },
     {
       name: "Design That Hits",
       slug: "design-that-hits",
